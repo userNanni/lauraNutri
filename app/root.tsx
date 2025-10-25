@@ -28,6 +28,14 @@ export const links: Route.LinksFunction = () => [
 
 const queryClient = new QueryClient();
 
+
+export function meta() {
+  return [
+    { title: "Laura Nutri" },
+    { name: "description", content: "Controle suas refeições" },
+  ];
+}
+
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt-br">
